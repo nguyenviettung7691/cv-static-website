@@ -77,6 +77,7 @@ const certifications = [
         issuerUrl: 'https://www.credly.com/org/microsoft-certification',
         logo: 'https://devicons.io/devicons/icons/github-copilot.svg',
         issued: '2026-12',
+        expires: '2027-06',
         desc: `<p>Use Copilot deliberately as a productivity accelerator to achieve quality outcomes, applying it to refactoring, tests, and repetitive logic and evaluating suggestions for correctness and maintainability. Powered by Verified Proficiency; opt-in and privacy-first.</p>`,
     },
     {
@@ -88,6 +89,7 @@ const certifications = [
         issuerUrl: 'https://www.credly.com/org/anthropic',
         logo: 'https://devicons.io/devicons/icons/anthropic-icon.svg',
         issued: '2026-12',
+        expires: '2027-12',
         desc: `<p>Orchestrate durable multi-agent systems, engineer reliable integrations and retrieval, monitor quality and cost, diagnose failures and lead incident response, build release-gating evaluations, optimize cost and latency at scale, secure tool-using agents, and operate coding-agent fleets.</p>`,
     },
     {
@@ -99,6 +101,7 @@ const certifications = [
         issuerUrl: 'https://www.credly.com/org/anthropic',
         logo: 'https://devicons.io/devicons/icons/anthropic-icon.svg',
         issued: '2026-11',
+        expires: '2027-11',
         desc: `<p>Design and lead enterprise-scale Claude deployments, architect integrations, optimize systems at scale, and apply governance and responsible deployment practices.</p>`,
     },
     {
@@ -110,6 +113,7 @@ const certifications = [
         issuerUrl: 'https://www.credly.com/org/anthropic',
         logo: 'https://devicons.io/devicons/icons/anthropic-icon.svg',
         issued: '2026-11',
+        expires: '2027-11',
         desc: `<p>Design and build production-grade applications with Claude using Claude Code, the Claude Agent SDK, the Claude API, and MCP.</p>`,
     },
     {
@@ -121,6 +125,7 @@ const certifications = [
         issuerUrl: 'https://www.credly.com/org/anthropic',
         logo: 'https://devicons.io/devicons/icons/anthropic-icon.svg',
         issued: '2026-11',
+        expires: '2027-11',
         desc: `<p>Build, integrate, and ship production applications and agents on Claude using the Claude API, Claude Code, custom tools, and MCP servers.</p>`,
     },
     {
@@ -132,6 +137,7 @@ const certifications = [
         issuerUrl: 'https://learn.microsoft.com/en-us/credentials/',
         logo: 'https://devicons.io/devicons/icons/microsoft-azure.svg',
         issued: '2026-06',
+        expires: '2027-06',
         desc: `<p>Demonstrate key skills to configure, manage, secure, and administer key professional functions in Microsoft Azure.</p>`,
     },
     {

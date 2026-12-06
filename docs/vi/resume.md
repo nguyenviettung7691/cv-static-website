@@ -77,6 +77,7 @@ const certifications = [
         issuerUrl: 'https://www.credly.com/org/microsoft-certification',
         logo: 'https://devicons.io/devicons/icons/github-copilot.svg',
         issued: '2026-12',
+        expires: '2027-06',
         desc: `<p>Sử dụng Copilot một cách có chủ đích như một công cụ tăng tốc năng suất để đạt được kết quả chất lượng, áp dụng nó vào việc tái cấu trúc mã, kiểm thử, xử lý các logic lặp đi lặp lại và đánh giá các đề xuất về tính chính xác và khả năng bảo trì. Được hỗ trợ bởi Verified Proficiency; tùy chọn tham gia và ưu tiên quyền riêng tư.</p>`,
     },
     {
@@ -88,6 +89,7 @@ const certifications = [
         issuerUrl: 'https://www.credly.com/org/anthropic',
         logo: 'https://devicons.io/devicons/icons/anthropic-icon.svg',
         issued: '2026-12',
+        expires: '2027-12',
         desc: `<p>Điều phối các hệ thống đa tác nhân bền vững, thiết kế các giải pháp tích hợp và truy xuất đáng tin cậy, giám sát chất lượng và chi phí, chẩn đoán lỗi và dẫn dắt phản ứng sự cố, xây dựng các đánh giá kiểm soát phát hành, tối ưu hóa chi phí và độ trễ ở quy mô lớn, bảo mật các tác nhân sử dụng công cụ và vận hành các nhóm tác nhân lập trình.</p>`,
     },
     {
@@ -99,6 +101,7 @@ const certifications = [
         issuerUrl: 'https://www.credly.com/org/anthropic',
         logo: 'https://devicons.io/devicons/icons/anthropic-icon.svg',
         issued: '2026-11',
+        expires: '2027-11',
         desc: `<p>Có thể thiết kế và dẫn dắt việc triển khai Claude ở quy mô doanh nghiệp, xây dựng cấu trúc các tích hợp, tối ưu hóa hệ thống trên quy mô lớn, đồng thời áp dụng các quy tắc quản trị và thực tiễn triển khai có trách nhiệm.</p>`,
     },
     {
@@ -110,6 +113,7 @@ const certifications = [
         issuerUrl: 'https://www.credly.com/org/anthropic',
         logo: 'https://devicons.io/devicons/icons/anthropic-icon.svg',
         issued: '2026-11',
+        expires: '2027-11',
         desc: `<p>Có thể thiết kế và xây dựng các ứng dụng ở cấp độ sản xuất với Claude, thông qua việc sử dụng Claude Code, Claude Agent SDK, Claude API và MCP.</p>`,
     },
     {
@@ -121,6 +125,7 @@ const certifications = [
         issuerUrl: 'https://www.credly.com/org/anthropic',
         logo: 'https://devicons.io/devicons/icons/anthropic-icon.svg',
         issued: '2026-11',
+        expires: '2027-11',
         desc: `<p>Có khả năng xây dựng, tích hợp và triển khai các ứng dụng cũng như tác nhân (agent) thực tế trên nền tảng Claude, thông qua việc sử dụng Claude API, Claude Code, các công cụ tùy chỉnh và máy chủ MCP.</p>`,
     },
     {
@@ -132,6 +137,7 @@ const certifications = [
         issuerUrl: 'https://learn.microsoft.com/en-us/credentials/',
         logo: 'https://devicons.io/devicons/icons/microsoft-azure.svg',
         issued: '2026-06',
+        expires: '2027-06',
         desc: `<p>Thể hiện các kỹ năng then chốt trong việc cấu hình, quản lý, bảo mật và vận hành các chức năng chuyên môn quan trọng trong Microsoft Azure.</p>`,
     },
     {
