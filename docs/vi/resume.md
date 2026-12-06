@@ -69,6 +69,28 @@ const experiences = [
 
 const certifications = [
     {
+        title: 'Huy hiệu Microsoft Pro: GitHub Copilot - Thành thạo',
+        groupId: 'microsoft-pro-badge',
+        groupTitle: 'Huy hiệu Microsoft Pro',
+        url: 'https://www.credly.com/badges/8fae2144-5991-4f1a-8144-f79df8d70df3/public_url',
+        issuer: 'Microsoft',
+        issuerUrl: 'https://www.credly.com/org/microsoft-certification',
+        logo: 'https://devicons.io/devicons/icons/github-copilot.svg',
+        issued: '2026-12',
+        desc: `<p>Sử dụng Copilot một cách có chủ đích như một công cụ tăng tốc năng suất để đạt được kết quả chất lượng, áp dụng nó vào việc tái cấu trúc mã, kiểm thử, xử lý các logic lặp đi lặp lại và đánh giá các đề xuất về tính chính xác và khả năng bảo trì. Được hỗ trợ bởi Verified Proficiency; tùy chọn tham gia và ưu tiên quyền riêng tư.</p>`,
+    },
+    {
+        title: 'Nhà phát triển được chứng nhận Claude - Chuyên nghiệp',
+        groupId: 'claude-certified',
+        groupTitle: 'Chứng nhận Claude',
+        url: 'https://www.credly.com/badges/579a6b8e-d6de-40a3-a85e-2e199ba838f3/public_url',
+        issuer: 'Anthropic',
+        issuerUrl: 'https://www.credly.com/org/anthropic',
+        logo: 'https://devicons.io/devicons/icons/anthropic-icon.svg',
+        issued: '2026-12',
+        desc: `<p>Điều phối các hệ thống đa tác nhân bền vững, thiết kế các giải pháp tích hợp và truy xuất đáng tin cậy, giám sát chất lượng và chi phí, chẩn đoán lỗi và dẫn dắt phản ứng sự cố, xây dựng các đánh giá kiểm soát phát hành, tối ưu hóa chi phí và độ trễ ở quy mô lớn, bảo mật các tác nhân sử dụng công cụ và vận hành các nhóm tác nhân lập trình.</p>`,
+    },
+    {
         title: 'Kiến trúc sư được chứng nhận Claude - Chuyên nghiệp',
         groupId: 'claude-certified',
         groupTitle: 'Chứng nhận Claude',

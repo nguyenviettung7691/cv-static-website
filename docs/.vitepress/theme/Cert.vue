@@ -28,6 +28,8 @@ const microsoft = [
 ]
 
 const credly = [
+  '8fae2144-5991-4f1a-8144-f79df8d70df3',
+  '579a6b8e-d6de-40a3-a85e-2e199ba838f3',
   '20b9afe9-6bf2-4466-89a5-a477c4bb07b5',
   '93f6512c-0387-4d41-8067-cb6bbe49adc2',
   '8ee7fc55-e289-4861-ab44-9ca6b2737c6d',

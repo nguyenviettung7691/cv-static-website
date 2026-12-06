@@ -69,6 +69,28 @@ const experiences = [
 
 const certifications = [
     {
+        title: 'Microsoft Pro Badge: GitHub Copilot - Proficient',
+        groupId: 'microsoft-pro-badge',
+        groupTitle: 'Microsoft Pro Badge',
+        url: 'https://www.credly.com/badges/8fae2144-5991-4f1a-8144-f79df8d70df3/public_url',
+        issuer: 'Microsoft',
+        issuerUrl: 'https://www.credly.com/org/microsoft-certification',
+        logo: 'https://devicons.io/devicons/icons/github-copilot.svg',
+        issued: '2026-12',
+        desc: `<p>Use Copilot deliberately as a productivity accelerator to achieve quality outcomes, applying it to refactoring, tests, and repetitive logic and evaluating suggestions for correctness and maintainability. Powered by Verified Proficiency; opt-in and privacy-first.</p>`,
+    },
+    {
+        title: 'Claude Certified Developer - Professional',
+        groupId: 'claude-certified',
+        groupTitle: 'Claude Certified',
+        url: 'https://www.credly.com/badges/579a6b8e-d6de-40a3-a85e-2e199ba838f3/public_url',
+        issuer: 'Anthropic',
+        issuerUrl: 'https://www.credly.com/org/anthropic',
+        logo: 'https://devicons.io/devicons/icons/anthropic-icon.svg',
+        issued: '2026-12',
+        desc: `<p>Orchestrate durable multi-agent systems, engineer reliable integrations and retrieval, monitor quality and cost, diagnose failures and lead incident response, build release-gating evaluations, optimize cost and latency at scale, secure tool-using agents, and operate coding-agent fleets.</p>`,
+    },
+    {
         title: 'Claude Certified Architect - Professional',
         groupId: 'claude-certified',
         groupTitle: 'Claude Certified',
