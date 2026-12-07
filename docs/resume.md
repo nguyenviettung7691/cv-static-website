@@ -236,7 +236,7 @@ const certifications = [
     },
     {
         title: 'TOEFL ITP (573/677)',
-        issuer: 'IIG Vietnam',
+        issuer: 'IIE - University of Education, HCM, FLC',
         issuerUrl: 'https://iigvietnam.com/toefl-itp-test/',
         logo: 'https://www.iie.org/wp-content/uploads/2022/12/ETS-TOEFL-ITP-logo.png',
         issued: '2009-11',

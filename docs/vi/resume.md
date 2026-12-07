@@ -227,7 +227,7 @@ const certifications = [
     },
     {
         title: 'TOEIC (955/990)',
-        issuer: 'IIG Vietnam',
+        issuer: 'IIG Việt Nam',
         issuerUrl: 'https://iigvietnam.com/bai-thi-toeic/',
         logo: 'https://duhocglolink.com/wp-content/uploads/2019/05/luyen-thi-toeic-philippines-du-hoc-glolink-1.png',
         issued: '2014-03',
@@ -236,7 +236,7 @@ const certifications = [
     },
     {
         title: 'TOEFL ITP (573/677)',
-        issuer: 'IIG Vietnam',
+        issuer: 'IIE - Đại học Sư phạm TP.HCM, Trung tâm Ngoại ngữ',
         issuerUrl: 'https://iigvietnam.com/bai-thi-toefl-itp/',
         logo: 'https://www.iie.org/wp-content/uploads/2022/12/ETS-TOEFL-ITP-logo.png',
         issued: '2009-11',
